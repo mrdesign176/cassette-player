@@ -1,0 +1,13 @@
+{
+  "name": "Cassette Tape Player",
+  "short_name": "Cassette",
+  "description": "Classic Cassette Tape Player - Local, Online & YouTube Audio",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070809",
+  "theme_color": "#070809",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
