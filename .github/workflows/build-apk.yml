@@ -31,6 +31,7 @@ jobs:
 
       - name: Apply App Icon & Android TV / Landscape Support
         run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
           for pair in "mipmap-mdpi:48" "mipmap-hdpi:72" "mipmap-xhdpi:96" "mipmap-xxhdpi:144" "mipmap-xxxhdpi:192"; do
             dir="${pair%%:*}"
             size="${pair##*:}"
