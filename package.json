@@ -1,0 +1,11 @@
+{
+  "name": "cassette-tape-player",
+  "version": "1.0.0",
+  "description": "Retro 16:9 Cassette Tape Player",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}

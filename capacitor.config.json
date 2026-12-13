@@ -1,0 +1,8 @@
+{
+  "appId": "com.hiepnguyen.cassetteplayer",
+  "appName": "Cassette Tape Player",
+  "webDir": "public",
+  "server": {
+    "cleartext": true
+  }
+}
